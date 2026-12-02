@@ -1,0 +1,18 @@
+# DO: Daily Goal Planner
+
+> A calm daily rhythm for goals you actually intend to finish: DO proposes today's One Thing, measures each goal the way it really works, and builds your reviews from what actually happened. iPhone app by Ahmed Abdelaal, in English and Arabic (DO: مخطط الأهداف اليومية). App Store: https://apps.apple.com/app/id6812507821
+
+People who set goals and keep losing the thread: you want one clear next step each day, honest progress, and a short review, not a project-management tool.
+
+## Pages
+- [DO: Daily Goal Planner (English)](https://captain826.github.io/do-daily/): what it does, who it is for, FAQ
+- [DO: مخطط الأهداف اليومية (العربية)](https://captain826.github.io/do-daily/ar/): نفس المحتوى بالعربية
+- [Support](https://captain826.github.io/do-daily/support.html)
+- [Privacy Policy](https://captain826.github.io/do-daily/privacy.html)
+
+## FAQ
+- Is DO free? Yes. The whole app is free: no subscription, no trial and no locked features.
+- Do I need an account? No. DO has no account, no ads, no analytics and no networking code. Your goals, notes, photos and files stay on your iPhone. You can export a backup and restore it yourself.
+- How is DO different from a habit tracker? A goal is measured the way that goal works: milestones for an outcome, completed occurrences for discipline, four-week adherence for a routine. A goal with nothing meaningful to count shows no percentage instead of a made-up one.
+- Can I attach proof? Yes. Any action or checkup can require proof before it is completed: a photo from the camera or library, or a file.
+- Does it work in Arabic? Yes. DO is fully translated, with right-to-left layout and the locale's own calendar and numerals.
