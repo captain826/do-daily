@@ -10,9 +10,28 @@ People who set goals and keep losing the thread: you want one clear next step ea
 - [Support](https://captain826.github.io/do-daily/support.html)
 - [Privacy Policy](https://captain826.github.io/do-daily/privacy.html)
 
+- [Questions and answers](https://captain826.github.io/do-daily/faq.html)
+- [أسئلة وأجوبة](https://captain826.github.io/do-daily/ar/faq.html)
+
 ## FAQ
 - Is DO free? Yes. The whole app is free: no subscription, no trial and no locked features.
 - Do I need an account? No. DO has no account, no ads, no analytics and no networking code. Your goals, notes, photos and files stay on your iPhone. You can export a backup and restore it yourself.
 - How is DO different from a habit tracker? A goal is measured the way that goal works: milestones for an outcome, completed occurrences for discipline, four-week adherence for a routine. A goal with nothing meaningful to count shows no percentage instead of a made-up one.
 - Can I attach proof? Yes. Any action or checkup can require proof before it is completed: a photo from the camera or library, or a file.
 - Does it work in Arabic? Yes. DO is fully translated, with right-to-left layout and the locale's own calendar and numerals.
+- How do I set goals I'll actually keep? Keep the goal specific, decide how it will be measured (a finish line, a count, or a routine), and always know the next single action. DO asks for exactly that and proposes today's One Thing.
+- Why can't I stick to my goals? Common reasons: the goal is vague, the next step isn't clear, or progress is only checked when you remember. A small daily action and a short weekly review fix most of that.
+- How do I stay consistent? Make the daily step small enough to do on a bad day, put it at a set time, and review what actually happened each week instead of relying on memory.
+- How do I stop procrastinating? Shrink the task until starting is easy — one concrete next action — and do it at a time you've decided in advance. A reminder helps; a scolding one doesn't.
+- How do I do a weekly review? Look at what you planned and what really happened, note what slipped and why, and choose next week's one or two priorities. DO builds the review from your logged actions, not from memory.
+- How should I plan my day? Start with the one thing that moves your main goal, then what's due, then anything overdue. Keep the list short enough to finish.
+- How do I write New Year goals? Pick one to three goals, write each so you can tell when it's done or how it's counted, and decide the first small action for the first week of January.
+- What's the difference between a goal and a habit? A goal has an outcome or a finish line; a habit is something you repeat. DO measures each the way it works: milestones for outcomes, completed occurrences for discipline, four-week adherence for routines.
+- Should I track goals as a percentage? Only when the goal can honestly be counted. DO shows '3 of 5', '31 of 100' or '83% adherence' depending on the goal, and shows no percentage when there's nothing meaningful to count.
+- What is DO? A free iPhone goal planner: it proposes today's One Thing, measures each goal the way it really works, lets you attach proof, and builds daily, weekly and monthly reviews from what happened. English and Arabic.
+- Is DO free? Yes. The whole app is free: no subscription, no trial and no locked features.
+- Does DO need an account or internet? No. DO has no account and no networking code; your goals, notes, photos and files stay on your iPhone. You can export a backup yourself.
+- Can I attach proof that I did something? Yes. Any action or checkup can require a photo or a file before it's marked done.
+- Does DO send reminders? Each commitment has its own reminder strength — one cue when due, or a heads-up an hour ahead plus a next-morning cue — capped at three a day, and none of them scold.
+- Does DO have a widget? Yes, a Goal Journey widget in small and medium sizes showing your featured goal's real reading and next step.
+- Does DO work in Arabic? Yes, fully translated with right-to-left layout and the locale's calendar and numerals.
